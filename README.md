@@ -15,9 +15,27 @@ Software engineer and co-founder of [Albus](https://albus.org), a live board for
 | [Doxa Labs](https://github.com/doxa-labs) | Volunteer software for nonprofit research labs in different fields. We build the computerized experimental tasks their studies run on. |
 | [ExcelLabs](https://github.com/doxa-labs/ExcelLabs) | Lightweight C# library that creates Excel files on Windows, Linux, macOS, Android and iOS. |
 | [Blueway](https://blueway.app) | Digital tools for blue cruise yachts, built with a few friends as a volunteer project. It runs the race results of [The Bodrum Cup](https://www.bodrumcup.com) sailing festival, where Blueway is a silver sponsor. |
-| [Windows API Code Pack](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Microsoft stopped maintaining these libraries. I ported them to .NET Core 3.1, .NET 5/6 and .NET Framework 4.7, so enterprise apps can keep using them in production. |
+| [Windows API Code Pack](https://github.com/doxa-labs/Windows-API-Code-Pack-1.1) | Microsoft stopped maintaining these libraries. I keep a community fork alive, so enterprise apps can keep using them in production. [Details below](#windows-api-code-pack). |
 | [Traefik + Docker + Let's Encrypt](https://gist.github.com/fatihyildizhan/8f124039a9bd3801f0caf3c01c3601fb) | Production deployment guide with GitHub Container Registry. Kept up to date from Traefik v1 to v3. |
 | [Stack Overflow](https://stackoverflow.com/users/2125010/fatihyildizhan) | 112 answers on C#, MongoDB, iOS and Swift. 7 gold, 69 silver and 93 bronze badges. |
+
+## Windows API Code Pack
+
+<img align="right" src="https://raw.githubusercontent.com/doxa-labs/Windows-API-Code-Pack-1.1/master/docs/images/logo.png" alt="Windows API Code Pack logo" height="96">
+
+Windows API Code Pack for .NET 10, .NET 8 and .NET Framework: task dialogs, file dialogs, taskbar, shell properties, sensors and more. Version 2.0.0 (December 2026) follows 1.1.8 from 2022. It targets `net10.0-windows`, `net8.0-windows`, `net462`, `net472` and `net48`.
+
+[Repository](https://github.com/doxa-labs/Windows-API-Code-Pack-1.1) · [Wiki](https://github.com/doxa-labs/Windows-API-Code-Pack-1.1/wiki)
+
+| Package | Version | Downloads |
+|---|---|---|
+| [Core](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | [![version](https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Core?label=NuGet&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) | [![downloads](https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Core?label=downloads&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Core) |
+| [Shell](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | [![version](https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Shell?label=NuGet&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | [![downloads](https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Shell?label=downloads&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) |
+| [ShellExtensions](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | [![version](https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ShellExtensions?label=NuGet&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) | [![downloads](https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ShellExtensions?label=downloads&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ShellExtensions) |
+| [Sensors](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | [![version](https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-Sensors?label=NuGet&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) | [![downloads](https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-Sensors?label=downloads&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Sensors) |
+| [ExtendedLinguisticServices](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | [![version](https://badgen.net/nuget/v/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=NuGet&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) | [![downloads](https://badgen.net/nuget/dt/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices?label=downloads&color=004880)](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-ExtendedLinguisticServices) |
+
+<sub>A community fork, not affiliated with Microsoft.</sub>
 
 ## Research software
 
