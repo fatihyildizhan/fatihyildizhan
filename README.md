@@ -13,9 +13,9 @@ Software engineer and co-founder of [Albus](https://albus.org), a live board for
 | Project | What it does |
 |---|---|
 | [Doxa Labs](https://github.com/doxa-labs) | Volunteer software for nonprofit research labs in different fields. We build the computerized experimental tasks their studies run on. |
-| [ExcelLabs](https://github.com/doxa-labs/ExcelLabs) | Lightweight C# library that creates Excel files on Windows, Linux, macOS, Android and iOS. |
+| [ExcelLabs](https://github.com/doxa-labs/ExcelLabs) | Lightweight C# library that creates Excel files on Windows, Linux, macOS, Android and iOS. Zero dependencies, one small DLL. |
 | [Blueway](https://blueway.app) | Digital tools for blue cruise yachts, built with a few friends as a volunteer project. It runs the race results of [The Bodrum Cup](https://www.bodrumcup.com) sailing festival, where Blueway is a silver sponsor. |
-| [Windows API Code Pack](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Microsoft stopped maintaining these libraries. I ported them to .NET Core 3.1, .NET 5/6 and .NET Framework 4.7, so enterprise apps can keep using them in production. |
+| [Windows API Code Pack](https://www.nuget.org/packages/Microsoft-Windows10-APICodePack-Shell) | Microsoft stopped maintaining these libraries. My fork keeps them alive as a drop-in replacement with the same API. v2.0.0 supports .NET 10, .NET 8 and .NET Framework 4.6.2+, so enterprise apps can keep using them in production. |
 | [Traefik + Docker + Let's Encrypt](https://gist.github.com/fatihyildizhan/8f124039a9bd3801f0caf3c01c3601fb) | Production deployment guide with GitHub Container Registry. Kept up to date from Traefik v1 to v3. |
 | [Stack Overflow](https://stackoverflow.com/users/2125010/fatihyildizhan) | 112 answers on C#, MongoDB, iOS and Swift. 7 gold, 69 silver and 93 bronze badges. |
 
